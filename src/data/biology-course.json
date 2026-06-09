@@ -1,273 +1,653 @@
 {
   "course": {
-    "id": "bio-cellules",
-    "title": "Biologie — La cellule",
+    "id": "open-science-complet",
+    "title": "Open Science, Git & Programmation avancée",
     "sections": [
       {
-        "id": "membrane",
-        "title": "La membrane cellulaire",
-        "contentHtml": "<h3>Structure de la membrane plasmique</h3><p>La membrane est une <strong>bicouche lipidique</strong> composée de phospholipides. Chaque phospholipide possède une tête hydrophile (polaire) et deux queues hydrophobes (apolaires).</p><table><thead><tr><th>Composant</th><th>Rôle</th><th>Proportion</th></tr></thead><tbody><tr><td>Phospholipides</td><td>Structure de base</td><td>~50%</td></tr><tr><td>Protéines</td><td>Transport, récepteurs</td><td>~40%</td></tr><tr><td>Glucides</td><td>Reconnaissance cellulaire</td><td>~10%</td></tr></tbody></table><p><strong>Formule de la perméabilité :</strong> <em>P = k × A / d</em> où <em>k</em> est le coefficient de diffusion, <em>A</em> la surface et <em>d</em> l'épaisseur.</p>"
+        "id": "open-science",
+        "title": "Open Science — Définition et enjeux",
+        "contentHtml": "<img src=\"/images/image1.jpg\" alt=\"Chapitre I — Open Science\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>Chapitre I : Open Science et gestion avancée des données</h3><h4>1. Définition et enjeux de l'Open Science</h4><p><strong>Définition :</strong> L'Open Science est une <strong>démarche scientifique</strong> qui vise à rendre la recherche plus <em>transparente</em>, <em>accessible</em>, <em>collaborative</em> et <em>vérifiable</em>.</p><table><thead><tr><th>Enjeu</th><th>Objectif</th></tr></thead><tbody><tr><td>Accès libre</td><td>Réduire les barrières économiques aux résultats de recherche</td></tr><tr><td>Partage des données</td><td>Favoriser la réutilisation et l'innovation</td></tr><tr><td>Transparence</td><td>Accroître la confiance du public et des institutions</td></tr><tr><td>Impact sociétal</td><td>Meilleure diffusion des connaissances (éducation, santé, environnement)</td></tr></tbody></table><p><strong>Acteurs concernés :</strong> chercheurs, universités, organismes de financement, éditeurs scientifiques, citoyens.</p><p><strong>Exemple scientifique :</strong> si un chercheur publie ses données génétiques dans une banque de données mondiale (comme <em>GenBank</em>), un autre chercheur peut les utiliser pour développer une nouvelle étude.</p>"
       },
       {
-        "id": "mitochondrie",
-        "title": "La mitochondrie",
-        "contentHtml": "<h3>La centrale énergétique de la cellule</h3><p>La mitochondrie produit l'<strong>ATP</strong> par la respiration cellulaire. Elle possède sa propre ADN (ADNmt) et une double membrane.</p><table><thead><tr><th>Étape</th><th>Lieu</th><th>Produits</th></tr></thead><tbody><tr><td>Glycolyse</td><td>Cytoplasme</td><td>2 ATP, 2 NADH</td></tr><tr><td>Cycle de Krebs</td><td>Matrice mitochondriale</td><td>2 ATP, 6 NADH, 2 FADH₂</td></tr><tr><td>Chaîne respiratoire</td><td>Membrane interne</td><td>~34 ATP</td></tr></tbody></table><p><strong>Bilan total :</strong> <em>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ~38 ATP</em></p>"
+        "id": "reproductibilite",
+        "title": "Principes de la reproductibilité scientifique",
+        "contentHtml": "<h3>2. Principes de la reproductibilité scientifique</h3><table><thead><tr><th>Concept</th><th>Définition</th></tr></thead><tbody><tr><td><strong>Reproductibilité</strong></td><td>Capacité de répéter une expérience ou une analyse avec les <em>mêmes méthodes</em> et d'obtenir les <em>mêmes résultats</em></td></tr><tr><td><strong>Réplicabilité</strong></td><td>Possibilité d'obtenir des résultats <em>similaires</em> avec des <em>données différentes</em> mais une méthodologie comparable</td></tr></tbody></table><h4>Principes de la reproductibilité scientifique</h4><ul><li>Les résultats doivent être <strong>vérifiables</strong></li><li>Les données et méthodes doivent être <strong>partagées</strong></li><li>Utilisation d'<strong>outils ouverts</strong> pour documenter le processus</li><li>Permet de renforcer la <strong>confiance</strong> dans la recherche</li></ul><h4>Importance</h4><ul><li>Vérifier la validité des découvertes</li><li>Éviter la fraude ou les erreurs involontaires</li><li>Permettre des <strong>méta-analyses</strong> robustes</li></ul>"
       },
       {
-        "id": "noyau",
-        "title": "Le noyau cellulaire",
-        "contentHtml": "<h3>Le centre de contrôle génétique</h3><p>Le noyau contient l'<strong>ADN</strong> organisé en chromosomes. Il est entouré d'une enveloppe nucléaire à double membrane percée de pores nucléaires.</p><table><thead><tr><th>Structure</th><th>Fonction</th></tr></thead><tbody><tr><td>Chromatine</td><td>ADN + histones, stockage de l'information</td></tr><tr><td>Nucléole</td><td>Synthèse des ribosomes (ARNr)</td></tr><tr><td>Pores nucléaires</td><td>Échanges entre noyau et cytoplasme</td></tr><tr><td>Enveloppe nucléaire</td><td>Protection et compartimentation</td></tr></tbody></table><p><strong>Loi de Chargaff :</strong> <em>%A = %T</em> et <em>%G = %C</em> dans l'ADN double brin.</p>"
+        "id": "formats-ouverts",
+        "title": "Formats ouverts et interopérabilité des données",
+        "contentHtml": "<img src=\"/images/image2.jpg\" alt=\"Formats ouverts et Git\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>3. Formats ouverts et interopérabilité des données</h3><h4>a. Formats ouverts</h4><p>Standards <strong>accessibles à tous</strong>, non restreints par des licences propriétaires.</p><p><strong>Exemples :</strong> <em>.txt</em>, <em>.odt</em>, <em>.csv</em>, <em>.ods</em>, <em>.json</em>, <em>.xml</em></p><table><thead><tr><th>Avantage</th><th>Description</th></tr></thead><tbody><tr><td>Pérennité</td><td>Données compatibles sur le long terme</td></tr><tr><td>Partage</td><td>Facilité d'échange entre plateformes et logiciels</td></tr><tr><td>Indépendance</td><td>Moins de dépendance à un fournisseur unique</td></tr></tbody></table><h4>b. Interopérabilité</h4><ul><li>Capacité de différents systèmes à <strong>échanger et utiliser</strong> les données</li><li>Repose sur des standards communs (ex. <em>Dublin Core</em>, <em>Darwin Core</em> en biologie)</li><li>Favorise l'intégration dans des bases internationales (<em>GenBank</em>, <em>PANGAEA</em>, etc.)</li></ul><p><strong>Exemple :</strong> un fichier <em>CSV</em> peut être ouvert avec Excel, R ou Python, contrairement à certains fichiers propriétaires.</p>"
       },
       {
-        "id": "photosynthese",
-        "title": "La photosynthèse",
-        "contentHtml": "<h3>Conversion de l'énergie lumineuse</h3><p>La photosynthèse se déroule dans les <strong>chloroplastes</strong>, principalement dans les thylakoïdes (phase lumineuse) et le stroma (phase sombre).</p><table><thead><tr><th>Phase</th><th>Lieu</th><th>Réactions clés</th></tr></thead><tbody><tr><td>Phase lumineuse</td><td>Thylakoïdes</td><td>Photolyse de l'eau, production ATP et NADPH</td></tr><tr><td>Phase sombre (Calvin)</td><td>Stroma</td><td>Fixation du CO₂, synthèse du glucose</td></tr></tbody></table><p><strong>Équation globale :</strong> <em>6CO₂ + 6H₂O + lumière → C₆H₁₂O₆ + 6O₂</em></p><p>Rendement : environ <em>1%</em> de l'énergie solaire est convertie en énergie chimique.</p>"
+        "id": "workflow-git",
+        "title": "Workflow collaboratif avec Git et GitHub",
+        "contentHtml": "<img src=\"/images/image3.jpg\" alt=\"Commandes Git\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>4. Workflow collaboratif avec Git et GitHub</h3><table><thead><tr><th>Outil</th><th>Rôle</th></tr></thead><tbody><tr><td><strong>Git</strong></td><td>Système de gestion de versions distribué — suit toutes les modifications d'un projet</td></tr><tr><td><strong>GitHub / GitLab</strong></td><td>Plateformes collaboratives pour partager, contribuer et ouvrir des projets scientifiques</td></tr><tr><td><strong>Workflow</strong></td><td>Méthode qui organise le travail avec Git du début à la fin</td></tr></tbody></table><h4>Commandes Git principales</h4><table><thead><tr><th>Commande</th><th>Description</th></tr></thead><tbody><tr><td><em>git config --global user.name</em></td><td>Définir le nom de l'utilisateur</td></tr><tr><td><em>git config --global user.email</em></td><td>Définir l'adresse email</td></tr><tr><td><em>git init</em></td><td>Initialiser un nouveau dépôt Git local</td></tr><tr><td><em>git clone &lt;url&gt;</em></td><td>Cloner un dépôt existant</td></tr><tr><td><em>git status</em></td><td>Afficher l'état des fichiers (modifiés, ajoutés…)</td></tr><tr><td><em>git add &lt;fichier&gt;</em> / <em>git add .</em></td><td>Ajouter des fichiers à la zone de staging</td></tr><tr><td><em>git commit -m \"message\"</em></td><td>Enregistrer les changements avec un message</td></tr><tr><td><em>git log</em></td><td>Afficher l'historique des commits</td></tr><tr><td><em>git diff</em></td><td>Voir les différences entre versions</td></tr></tbody></table><h4>Résumé</h4><p>L'Open Science garantit <strong>transparence</strong>, <strong>reproductibilité</strong> et <strong>accessibilité</strong> des connaissances. Avec des formats ouverts et des outils comme Git/GitHub, les chercheurs renforcent la confiance dans les résultats scientifiques.</p>"
       },
       {
-        "id": "mitose",
-        "title": "La mitose",
-        "contentHtml": "<h3>Division cellulaire équationnelle</h3><p>La mitose permet la <strong>reproduction asexuée</strong> et la croissance. Elle produit deux cellules filles génétiquement identiques.</p><table><thead><tr><th>Phase</th><th>Événements principaux</th></tr></thead><tbody><tr><td>Prophase</td><td>Condensation des chromosomes, disparition de l'enveloppe nucléaire</td></tr><tr><td>Métaphase</td><td>Alignement des chromosomes sur la plaque équatoriale</td></tr><tr><td>Anaphase</td><td>Séparation des chromatides sœurs vers les pôles</td></tr><tr><td>Télophase</td><td>Reformation des enveloppes nucléaires, décondensation</td></tr><tr><td>Cytokinèse</td><td>Division du cytoplasme</td></tr></tbody></table><p><strong>Durée moyenne :</strong> <em>~1 à 2 heures</em> dans les cellules humaines.</p>"
+        "id": "tp-git-github",
+        "title": "TP Git et GitHub — Commandes de base",
+        "contentHtml": "<img src=\"/images/image4.jpg\" alt=\"TP Git GitHub\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>TP Git et GitHub — Commandes de base</h3><h4>Configuration initiale</h4><pre><code>git config --global user.name \"Nom\"\ngit config --global user.email \"Email\"\ngit config --global --list</code></pre><h4>Étapes du TP</h4><table><thead><tr><th>Étape</th><th>Commande</th><th>Description</th></tr></thead><tbody><tr><td>1</td><td><em>mkdir</em> + <em>cd</em> + <em>git init</em></td><td>Créer un dossier et initialiser Git</td></tr><tr><td>2</td><td><em>git status</em></td><td>Vérifier l'état du dépôt</td></tr><tr><td>3</td><td><em>git add .</em></td><td>Ajouter les fichiers au suivi</td></tr><tr><td>4</td><td><em>git commit -m \"message\"</em></td><td>Enregistrer une version</td></tr><tr><td>5</td><td><em>git remote add origin URL</em></td><td>Lier le dépôt local à GitHub</td></tr><tr><td>6</td><td><em>git push -u origin main</em></td><td>Envoyer les fichiers vers GitHub</td></tr><tr><td>7</td><td><em>git pull</em></td><td>Récupérer les mises à jour des collaborateurs</td></tr></tbody></table><p><strong>Exemple :</strong> <em>git add analyse.ipynb</em> puis <em>git commit -m \"Ajout du notebook d'analyse\"</em></p><img src=\"/images/image5.jpg\" alt=\"Résumé commandes Git\" style=\"max-width:100%;border-radius:1rem;margin-top:1rem\" />"
+      },
+      {
+        "id": "programmation-avancee",
+        "title": "Programmation avancée et automatisation",
+        "contentHtml": "<img src=\"/images/image7.jpg\" alt=\"Chapitre II Programmation\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>Chapitre II : Programmation avancée et automatisation</h3><h4>Programmation avancée</h4><p>Techniques et outils pour écrire du code <strong>structuré, efficace et réutilisable</strong> :</p><ul><li><strong>Modularité</strong> — fonctions, classes, modules</li><li><strong>Gestion des erreurs</strong> et exceptions</li><li><strong>Optimisation</strong> des performances</li><li><strong>Bibliothèques spécialisées</strong> — NumPy, Pandas, Seaborn</li><li><strong>Programmation orientée objet (POO)</strong></li></ul><p><strong>Exemples :</strong> utiliser NumPy pour des calculs scientifiques ; créer un script Python qui analyse et visualise des données.</p><h4>Automatisation</h4><p>Utiliser des scripts ou programmes pour exécuter des tâches <strong>répétitives ou chronophages</strong> sans intervention humaine directe.</p><ul><li>Améliorer l'efficacité et réduire les erreurs</li><li>Exemple : sauvegarde automatique avec Bash ou Python</li><li>Au cœur de la <strong>recherche reproductible</strong> et de la science ouverte</li></ul>"
+      },
+      {
+        "id": "bash-automatisation",
+        "title": "Scripts Bash avancés pour l'automatisation",
+        "contentHtml": "<img src=\"/images/image8.jpg\" alt=\"Scripts Bash\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>Scripts Bash avancés pour l'automatisation</h3><p><strong>Bash</strong> est un interpréteur de commandes Linux/Unix. Un <strong>script Bash</strong> est un fichier texte exécuté automatiquement.</p><h4>Structure d'un script</h4><pre><code>#!/bin/bash\necho \"Bonjour, ce script s'exécute automatiquement !\"</code></pre><ol><li><em>touch script.sh</em> — créer le fichier</li><li>Ajouter le code</li><li><em>chmod +x script.sh</em> — droits d'exécution</li><li><em>./script.sh</em> — lancer le script</li></ol><h4>Variables et structures de contrôle</h4><pre><code>nom=\"Sarra\"\necho \"Bonjour $nom\"\necho \"Utilisateur : $USER\"\necho \"Répertoire : $PWD\"</code></pre><p>Structures : <em>if</em>, boucles <em>for</em> et <em>while</em>.</p><h4>Gestion des erreurs</h4><pre><code>set -e  # Arrête le script en cas d'erreur</code></pre><p><strong>Task Scheduler (Windows)</strong> : équivalent de <em>cron</em> sur Linux pour planifier l'exécution de scripts.</p><img src=\"/images/image9.jpg\" alt=\"Bash structures de contrôle\" style=\"max-width:100%;border-radius:1rem;margin-top:1rem\" />"
+      },
+      {
+        "id": "numpy-pandas",
+        "title": "NumPy et Pandas — Exploration de données",
+        "contentHtml": "<img src=\"/images/image10.jpg\" alt=\"NumPy Pandas\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>NumPy, Pandas et Seaborn</h3><table><thead><tr><th>Bibliothèque</th><th>Rôle</th></tr></thead><tbody><tr><td><strong>NumPy</strong></td><td>Calculs numériques rapides, tableaux multidimensionnels (<em>ndarray</em>)</td></tr><tr><td><strong>Pandas</strong></td><td>Manipulation et analyse de données tabulaires (<em>DataFrame</em>)</td></tr><tr><td><strong>Seaborn</strong></td><td>Visualisation statistique avancée</td></tr></tbody></table><h4>NumPy</h4><pre><code>pip install numpy\nimport numpy as np\na = np.array([1, 2, 3, 4, 5])\nnp.sum(a)   # Somme\nnp.mean(a)  # Moyenne\na ** 2       # Carré (opérations vectorisées)</code></pre><p>NumPy est la base de Pandas, SciPy, Seaborn et Scikit-learn.</p><h4>Pandas</h4><pre><code>pip install pandas\nimport pandas as pd\ndf = pd.DataFrame(data)\ndf = pd.read_csv(\"donnees.csv\")\ndf.head()    # 5 premières lignes\ndf.describe() # Statistiques</code></pre><p>Idéal pour le <strong>nettoyage</strong>, la <strong>fusion</strong> et la <strong>transformation</strong> des données.</p><img src=\"/images/image11.jpg\" alt=\"Pandas DataFrame\" style=\"max-width:100%;border-radius:1rem;margin-top:1rem\" />"
+      },
+      {
+        "id": "seaborn-visualisation",
+        "title": "Seaborn — Visualisation avancée des données",
+        "contentHtml": "<img src=\"/images/image12.jpg\" alt=\"Pandas et Seaborn\" style=\"max-width:100%;border-radius:1rem;margin-bottom:1rem\" /><h3>Seaborn : visualisation avancée des données</h3><p>Seaborn est une bibliothèque basée sur <strong>Matplotlib</strong> pour créer des graphiques statistiques <em>élégants et informatifs</em>.</p><pre><code>pip install seaborn\nimport seaborn as sns\nimport matplotlib.pyplot as plt\nimport pandas as pd\n\ndf = pd.DataFrame({\n    \"Nom\": [\"Alice\", \"Bob\", \"Charles\", \"Dina\"],\n    \"Note\": [15, 18, 14, 19]\n})\n\nsns.barplot(x=\"Nom\", y=\"Note\", data=df)\nplt.title(\"Notes des étudiants\")\nplt.show()</code></pre><p>Seaborn permet une <strong>compréhension visuelle</strong> de la structure et de la distribution des données avant toute modélisation.</p><h4>Conclusion</h4><p>La visualisation avancée permet d'<strong>interpréter</strong> les données et de <strong>communiquer</strong> efficacement les résultats.</p><img src=\"/images/image13.jpg\" alt=\"Graphique Seaborn\" style=\"max-width:100%;border-radius:1rem;margin-top:1rem\" />"
       }
     ]
   },
   "questions": [
     {
       "id": "q01",
-      "sectionId": "membrane",
-      "text": "Quelle est la fonction principale de la membrane plasmique ?",
+      "sectionId": "open-science",
+      "text": "Qu'est-ce que l'Open Science ?",
       "options": [
-        { "id": "a", "text": "Séparer le contenu cellulaire du milieu extérieur" },
-        { "id": "b", "text": "Produire de l'ATP" },
-        { "id": "c", "text": "Stocker l'information génétique" },
-        { "id": "d", "text": "Synthétiser les protéines ribosomales" }
+        { "id": "a", "text": "Une démarche visant à rendre la recherche transparente, accessible, collaborative et vérifiable" },
+        { "id": "b", "text": "Une méthode de classification des espèces vivantes" },
+        { "id": "c", "text": "Un logiciel de gestion de laboratoire" },
+        { "id": "d", "text": "Une technique de microscopie électronique" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q02",
-      "sectionId": "membrane",
-      "text": "De quoi est principalement composée la bicouche lipidique ?",
+      "sectionId": "open-science",
+      "text": "Quel est un enjeu principal de l'Open Science ?",
       "options": [
-        { "id": "a", "text": "De phospholipides" },
-        { "id": "b", "text": "De cellulose" },
-        { "id": "c", "text": "De peptides" },
-        { "id": "d", "text": "De nucléotides" }
+        { "id": "a", "text": "Réduire les barrières économiques à l'accès aux résultats de recherche" },
+        { "id": "b", "text": "Augmenter le secret industriel" },
+        { "id": "c", "text": "Limiter le partage des données" },
+        { "id": "d", "text": "Restreindre la collaboration entre chercheurs" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q03",
-      "sectionId": "membrane",
-      "text": "Quelle partie du phospholipide est hydrophobe ?",
+      "sectionId": "open-science",
+      "text": "Qui sont des acteurs concernés par l'Open Science ?",
       "options": [
-        { "id": "a", "text": "Les deux queues lipidiques" },
-        { "id": "b", "text": "La tête phosphate" },
-        { "id": "c", "text": "Le groupe glucidique" },
-        { "id": "d", "text": "La chaîne protéique" }
+        { "id": "a", "text": "Chercheurs, universités, financeurs, éditeurs scientifiques et citoyens" },
+        { "id": "b", "text": "Uniquement les étudiants de lycée" },
+        { "id": "c", "text": "Seulement les éditeurs commerciaux privés" },
+        { "id": "d", "text": "Les entreprises pharmaceutiques exclusivement" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q04",
-      "sectionId": "membrane",
-      "text": "Quel rôle jouent les protéines de membrane ?",
+      "sectionId": "open-science",
+      "text": "GenBank est cité dans le cours comme exemple de :",
       "options": [
-        { "id": "a", "text": "Transport et réception de signaux" },
-        { "id": "b", "text": "Réplication de l'ADN" },
-        { "id": "c", "text": "Photosynthèse" },
-        { "id": "d", "text": "Division du noyau" }
+        { "id": "a", "text": "Banque de données mondiale pour partager des données génétiques" },
+        { "id": "b", "text": "Revue scientifique à comité de lecture" },
+        { "id": "c", "text": "Microscope électronique" },
+        { "id": "d", "text": "Plateforme de cours en ligne" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q05",
-      "sectionId": "mitochondrie",
-      "text": "Quelle molécule énergétique est produite par la mitochondrie ?",
+      "sectionId": "open-science",
+      "text": "L'impact sociétal de l'Open Science concerne notamment :",
       "options": [
-        { "id": "a", "text": "L'ATP" },
-        { "id": "b", "text": "L'ADN" },
-        { "id": "c", "text": "Le glucose" },
-        { "id": "d", "text": "L'ARNm" }
+        { "id": "a", "text": "L'éducation, la santé et l'environnement" },
+        { "id": "b", "text": "Uniquement le sport professionnel" },
+        { "id": "c", "text": "La mode et le luxe" },
+        { "id": "d", "text": "Les réseaux sociaux seulement" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q06",
-      "sectionId": "mitochondrie",
-      "text": "Où se déroule le cycle de Krebs ?",
+      "sectionId": "open-science",
+      "text": "Le partage des données dans l'Open Science vise à :",
       "options": [
-        { "id": "a", "text": "Dans la matrice mitochondriale" },
-        { "id": "b", "text": "Dans le cytoplasme" },
-        { "id": "c", "text": "Dans le noyau" },
-        { "id": "d", "text": "Dans le réticulum endoplasmique" }
+        { "id": "a", "text": "Favoriser la réutilisation et l'innovation" },
+        { "id": "b", "text": "Empêcher toute réutilisation des résultats" },
+        { "id": "c", "text": "Limiter l'accès aux chercheurs étrangers" },
+        { "id": "d", "text": "Supprimer les publications scientifiques" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q07",
-      "sectionId": "mitochondrie",
-      "text": "Combien d'ATP environ produit la respiration cellulaire complète ?",
+      "sectionId": "reproductibilite",
+      "text": "La reproductibilité scientifique consiste à :",
       "options": [
-        { "id": "a", "text": "Environ 38 ATP" },
-        { "id": "b", "text": "2 ATP" },
-        { "id": "c", "text": "100 ATP" },
-        { "id": "d", "text": "Aucun ATP" }
+        { "id": "a", "text": "Répéter une expérience avec les mêmes méthodes et obtenir les mêmes résultats" },
+        { "id": "b", "text": "Obtenir des résultats différents à chaque répétition" },
+        { "id": "c", "text": "Publier sans partager les données" },
+        { "id": "d", "text": "Utiliser uniquement des données confidentielles" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q08",
-      "sectionId": "mitochondrie",
-      "text": "Quelle est la particularité génétique de la mitochondrie ?",
+      "sectionId": "reproductibilite",
+      "text": "La réplicabilité scientifique consiste à :",
       "options": [
-        { "id": "a", "text": "Elle possède son propre ADN (ADNmt)" },
-        { "id": "b", "text": "Elle n'a aucun acide nucléique" },
-        { "id": "c", "text": "Elle contient uniquement de l'ARNr" },
-        { "id": "d", "text": "Son ADN est identique à celui du noyau" }
+        { "id": "a", "text": "Obtenir des résultats similaires avec des données différentes et une méthodologie comparable" },
+        { "id": "b", "text": "Copier exactement le même fichier de données" },
+        { "id": "c", "text": "Reproduire uniquement le titre de l'article" },
+        { "id": "d", "text": "Changer totalement la méthode sans justification" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q09",
-      "sectionId": "noyau",
-      "text": "Quelle molécule est stockée dans le noyau ?",
+      "sectionId": "reproductibilite",
+      "text": "Pour favoriser la reproductibilité, les chercheurs doivent :",
       "options": [
-        { "id": "a", "text": "L'ADN" },
-        { "id": "b", "text": "L'ATP uniquement" },
-        { "id": "c", "text": "Le glucose" },
-        { "id": "d", "text": "Les lipides de membrane" }
+        { "id": "a", "text": "Partager les données et les méthodes" },
+        { "id": "b", "text": "Garder le code source secret" },
+        { "id": "c", "text": "Éviter toute documentation" },
+        { "id": "d", "text": "Ne jamais publier les protocoles expérimentaux" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q10",
-      "sectionId": "noyau",
-      "text": "Quel est le rôle du nucléole ?",
+      "sectionId": "reproductibilite",
+      "text": "Pourquoi la reproductibilité est-elle importante ?",
       "options": [
-        { "id": "a", "text": "Synthèse des ribosomes" },
-        { "id": "b", "text": "Production d'ATP" },
-        { "id": "c", "text": "Division cellulaire" },
-        { "id": "d", "text": "Photosynthèse" }
+        { "id": "a", "text": "Pour vérifier la validité des découvertes et éviter les erreurs" },
+        { "id": "b", "text": "Pour accélérer la fraude scientifique" },
+        { "id": "c", "text": "Pour empêcher les méta-analyses" },
+        { "id": "d", "text": "Pour réduire la confiance du public" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q11",
-      "sectionId": "noyau",
-      "text": "Que permettent les pores nucléaires ?",
+      "sectionId": "reproductibilite",
+      "text": "Selon le cours, un principe de la reproductibilité scientifique est que :",
       "options": [
-        { "id": "a", "text": "Les échanges entre noyau et cytoplasme" },
-        { "id": "b", "text": "La synthèse de l'ATP" },
-        { "id": "c", "text": "La division du cytoplasme" },
-        { "id": "d", "text": "La fixation du CO₂" }
+        { "id": "a", "text": "Les résultats doivent être vérifiables" },
+        { "id": "b", "text": "Les données doivent rester secrètes" },
+        { "id": "c", "text": "Les méthodes ne doivent jamais être documentées" },
+        { "id": "d", "text": "Seuls les éditeurs peuvent vérifier les résultats" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q12",
-      "sectionId": "noyau",
-      "text": "Selon la loi de Chargaff, dans l'ADN double brin :",
+      "sectionId": "reproductibilite",
+      "text": "La reproductibilité permet notamment de :",
       "options": [
-        { "id": "a", "text": "%A = %T et %G = %C" },
-        { "id": "b", "text": "%A = %G" },
-        { "id": "c", "text": "%T = %C" },
-        { "id": "d", "text": "Toutes les bases sont égales" }
+        { "id": "a", "text": "Réaliser des méta-analyses robustes" },
+        { "id": "b", "text": "Empêcher toute vérification des découvertes" },
+        { "id": "c", "text": "Augmenter les erreurs involontaires" },
+        { "id": "d", "text": "Réduire la transparence de la recherche" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q13",
-      "sectionId": "photosynthese",
-      "text": "Dans quel organite se déroule la photosynthèse ?",
+      "sectionId": "formats-ouverts",
+      "text": "Qu'est-ce qu'un format ouvert ?",
       "options": [
-        { "id": "a", "text": "Le chloroplaste" },
-        { "id": "b", "text": "La mitochondrie" },
-        { "id": "c", "text": "Le noyau" },
-        { "id": "d", "text": "Le lysosome" }
+        { "id": "a", "text": "Un standard accessible à tous, non restreint par des licences propriétaires" },
+        { "id": "b", "text": "Un format exclusivement réservé à Microsoft" },
+        { "id": "c", "text": "Un fichier crypté et secret" },
+        { "id": "d", "text": "Un format image uniquement" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q14",
-      "sectionId": "photosynthese",
-      "text": "Où se déroule la phase lumineuse ?",
+      "sectionId": "formats-ouverts",
+      "text": "Quels exemples de formats ouverts sont cités dans le cours ?",
       "options": [
-        { "id": "a", "text": "Dans les thylakoïdes" },
-        { "id": "b", "text": "Dans le stroma" },
-        { "id": "c", "text": "Dans le cytoplasme" },
-        { "id": "d", "text": "Dans le nucléole" }
+        { "id": "a", "text": ".txt, .csv, .json, .xml" },
+        { "id": "b", "text": ".exe et .dll uniquement" },
+        { "id": "c", "text": ".psd Adobe exclusivement" },
+        { "id": "d", "text": ".zip et .rar seulement" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q15",
-      "sectionId": "photosynthese",
-      "text": "Quel est le produit principal de la photosynthèse ?",
+      "sectionId": "formats-ouverts",
+      "text": "Un avantage des formats ouverts mentionné dans le cours est :",
       "options": [
-        { "id": "a", "text": "Le glucose (C₆H₁₂O₆)" },
-        { "id": "b", "text": "L'ATP uniquement" },
-        { "id": "c", "text": "Le CO₂" },
-        { "id": "d", "text": "L'urée" }
+        { "id": "a", "text": "La pérennité des données et un partage facilité entre logiciels" },
+        { "id": "b", "text": "Une dépendance accrue à un seul fournisseur" },
+        { "id": "c", "text": "L'impossibilité d'ouvrir les fichiers avec d'autres programmes" },
+        { "id": "d", "text": "La suppression automatique des anciennes données" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q16",
-      "sectionId": "photosynthese",
-      "text": "Quel gaz est libéré lors de la photosynthèse ?",
+      "sectionId": "formats-ouverts",
+      "text": "L'interopérabilité consiste à :",
       "options": [
-        { "id": "a", "text": "L'oxygène (O₂)" },
-        { "id": "b", "text": "Le CO₂" },
-        { "id": "c", "text": "L'azote (N₂)" },
-        { "id": "d", "text": "Le méthane (CH₄)" }
+        { "id": "a", "text": "Permettre à différents systèmes d'échanger et utiliser les données" },
+        { "id": "b", "text": "Empêcher le partage entre logiciels différents" },
+        { "id": "c", "text": "Utiliser uniquement un standard privé" },
+        { "id": "d", "text": "Stocker les données uniquement hors ligne" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q17",
-      "sectionId": "mitose",
-      "text": "Combien de cellules filles produit la mitose ?",
+      "sectionId": "formats-ouverts",
+      "text": "Quels standards d'interopérabilité sont mentionnés en biologie ?",
       "options": [
-        { "id": "a", "text": "2 cellules identiques" },
-        { "id": "b", "text": "4 cellules différentes" },
-        { "id": "c", "text": "1 seule cellule" },
-        { "id": "d", "text": "8 cellules" }
+        { "id": "a", "text": "Dublin Core et Darwin Core" },
+        { "id": "b", "text": "HTML et CSS uniquement" },
+        { "id": "c", "text": "MP3 et MP4" },
+        { "id": "d", "text": "JPEG et PNG" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q18",
-      "sectionId": "mitose",
-      "text": "À quelle phase les chromosomes s'alignent sur la plaque équatoriale ?",
+      "sectionId": "formats-ouverts",
+      "text": "L'exemple du fichier CSV montre que :",
       "options": [
-        { "id": "a", "text": "La métaphase" },
-        { "id": "b", "text": "La prophase" },
-        { "id": "c", "text": "La télophase" },
-        { "id": "d", "text": "La cytokinèse" }
+        { "id": "a", "text": "Il peut être ouvert avec Excel, R ou Python, contrairement à certains fichiers propriétaires" },
+        { "id": "b", "text": "Il ne peut être ouvert qu'avec Microsoft Excel" },
+        { "id": "c", "text": "Il est incompatible avec la science ouverte" },
+        { "id": "d", "text": "Il ne peut pas être partagé entre chercheurs" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q19",
-      "sectionId": "mitose",
-      "text": "Que se passe-t-il pendant l'anaphase ?",
+      "sectionId": "workflow-git",
+      "text": "Git est :",
       "options": [
-        { "id": "a", "text": "Séparation des chromatides sœurs vers les pôles" },
-        { "id": "b", "text": "Condensation des chromosomes" },
-        { "id": "c", "text": "Reformation de l'enveloppe nucléaire" },
-        { "id": "d", "text": "Réplication de l'ADN" }
+        { "id": "a", "text": "Un système de gestion de versions distribué" },
+        { "id": "b", "text": "Un microscope électronique" },
+        { "id": "c", "text": "Une banque de données génétiques" },
+        { "id": "d", "text": "Un format de fichier image" }
       ],
       "correctOptionId": "a"
     },
     {
       "id": "q20",
-      "sectionId": "mitose",
-      "text": "Quel est le rôle principal de la mitose ?",
+      "sectionId": "workflow-git",
+      "text": "GitHub et GitLab permettent :",
       "options": [
-        { "id": "a", "text": "Croissance et renouvellement des tissus" },
-        { "id": "b", "text": "Production de gamètes" },
-        { "id": "c", "text": "Photosynthèse" },
-        { "id": "d", "text": "Respiration cellulaire" }
+        { "id": "a", "text": "Le partage, la contribution et l'ouverture de projets scientifiques" },
+        { "id": "b", "text": "Uniquement la publication d'articles papier" },
+        { "id": "c", "text": "Le stockage secret sans traçabilité" },
+        { "id": "d", "text": "La suppression de l'historique des modifications" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q21",
+      "sectionId": "workflow-git",
+      "text": "Que fait la commande git init ?",
+      "options": [
+        { "id": "a", "text": "Initialise un nouveau dépôt Git local" },
+        { "id": "b", "text": "Supprime un dépôt existant" },
+        { "id": "c", "text": "Publie directement sur GitHub" },
+        { "id": "d", "text": "Fusionne deux branches" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q22",
+      "sectionId": "workflow-git",
+      "text": "Que fait la commande git clone <url> ?",
+      "options": [
+        { "id": "a", "text": "Clone un dépôt existant à partir d'une URL" },
+        { "id": "b", "text": "Crée une nouvelle branche" },
+        { "id": "c", "text": "Configure l'email de l'utilisateur" },
+        { "id": "d", "text": "Envoie les modifications au serveur distant" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q23",
+      "sectionId": "workflow-git",
+      "text": "Quelle étape fait partie du workflow Git décrit dans le cours ?",
+      "options": [
+        { "id": "a", "text": "Collaborer via des branches (git branch, git merge)" },
+        { "id": "b", "text": "Supprimer toutes les versions précédentes" },
+        { "id": "c", "text": "Interdire le travail en équipe" },
+        { "id": "d", "text": "Cacher les modifications aux collaborateurs" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q24",
+      "sectionId": "workflow-git",
+      "text": "Un avantage de Git pour la science ouverte est :",
+      "options": [
+        { "id": "a", "text": "La traçabilité des modifications" },
+        { "id": "b", "text": "L'anonymat total des auteurs" },
+        { "id": "c", "text": "L'impossibilité de collaborer à distance" },
+        { "id": "d", "text": "La perte de l'historique du projet" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q25",
+      "sectionId": "workflow-git",
+      "text": "Que fait la commande git status ?",
+      "options": [
+        { "id": "a", "text": "Affiche l'état des fichiers (modifiés, ajoutés…)" },
+        { "id": "b", "text": "Supprime le dépôt Git" },
+        { "id": "c", "text": "Clone un dépôt distant" },
+        { "id": "d", "text": "Configure l'email de l'utilisateur" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q26",
+      "sectionId": "workflow-git",
+      "text": "Que fait git commit -m \"message\" ?",
+      "options": [
+        { "id": "a", "text": "Enregistre les changements avec un message descriptif" },
+        { "id": "b", "text": "Télécharge les mises à jour depuis GitHub" },
+        { "id": "c", "text": "Crée une nouvelle branche" },
+        { "id": "d", "text": "Affiche les différences entre versions" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q27",
+      "sectionId": "workflow-git",
+      "text": "À quoi sert git diff ?",
+      "options": [
+        { "id": "a", "text": "Voir les différences entre versions" },
+        { "id": "b", "text": "Envoyer les fichiers vers GitHub" },
+        { "id": "c", "text": "Initialiser un dépôt local" },
+        { "id": "d", "text": "Fusionner deux branches" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q28",
+      "sectionId": "workflow-git",
+      "text": "Selon le résumé du cours, l'Open Science garantit notamment :",
+      "options": [
+        { "id": "a", "text": "La transparence, la reproductibilité et l'accessibilité des connaissances" },
+        { "id": "b", "text": "Le secret des données de recherche" },
+        { "id": "c", "text": "L'interdiction du partage de code" },
+        { "id": "d", "text": "La suppression de l'historique des modifications" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q29",
+      "sectionId": "tp-git-github",
+      "text": "Que fait git remote add origin URL ?",
+      "options": [
+        { "id": "a", "text": "Lie le dépôt local à un dépôt distant sur GitHub" },
+        { "id": "b", "text": "Supprime le dépôt distant" },
+        { "id": "c", "text": "Clone un dépôt existant" },
+        { "id": "d", "text": "Affiche l'historique des commits" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q30",
+      "sectionId": "tp-git-github",
+      "text": "Que fait git push -u origin main ?",
+      "options": [
+        { "id": "a", "text": "Envoie les fichiers du projet vers GitHub" },
+        { "id": "b", "text": "Récupère les changements des collaborateurs" },
+        { "id": "c", "text": "Crée un nouveau dossier local" },
+        { "id": "d", "text": "Ajoute des fichiers à la zone de staging" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q31",
+      "sectionId": "tp-git-github",
+      "text": "Que fait la commande git pull ?",
+      "options": [
+        { "id": "a", "text": "Récupère les changements faits par d'autres collaborateurs" },
+        { "id": "b", "text": "Enregistre une nouvelle version locale" },
+        { "id": "c", "text": "Initialise un dépôt Git vide" },
+        { "id": "d", "text": "Supprime tous les fichiers suivis" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q32",
+      "sectionId": "tp-git-github",
+      "text": "Dans le TP, après git init, quelle commande vérifie l'état du dépôt ?",
+      "options": [
+        { "id": "a", "text": "git status" },
+        { "id": "b", "text": "git log" },
+        { "id": "c", "text": "git pull" },
+        { "id": "d", "text": "git clone" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q33",
+      "sectionId": "programmation-avancee",
+      "text": "La programmation avancée permet d'écrire du code :",
+      "options": [
+        { "id": "a", "text": "Structuré, efficace et réutilisable" },
+        { "id": "b", "text": "Uniquement en langage machine" },
+        { "id": "c", "text": "Sans fonctions ni modules" },
+        { "id": "d", "text": "Impossible à maintenir" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q34",
+      "sectionId": "programmation-avancee",
+      "text": "Quelles bibliothèques spécialisées sont citées dans le cours ?",
+      "options": [
+        { "id": "a", "text": "NumPy, Pandas et Seaborn" },
+        { "id": "b", "text": "Photoshop et Illustrator" },
+        { "id": "c", "text": "Word et Excel uniquement" },
+        { "id": "d", "text": "Java et C++ exclusivement" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q35",
+      "sectionId": "programmation-avancee",
+      "text": "L'automatisation consiste à :",
+      "options": [
+        { "id": "a", "text": "Exécuter automatiquement des tâches répétitives sans intervention humaine directe" },
+        { "id": "b", "text": "Empêcher l'exécution de scripts" },
+        { "id": "c", "text": "Augmenter les erreurs humaines" },
+        { "id": "d", "text": "Supprimer toute traçabilité des analyses" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q36",
+      "sectionId": "programmation-avancee",
+      "text": "Pourquoi l'automatisation est-elle importante en science ouverte ?",
+      "options": [
+        { "id": "a", "text": "Elle garantit la cohérence et la traçabilité des analyses" },
+        { "id": "b", "text": "Elle rend les résultats impossibles à reproduire" },
+        { "id": "c", "text": "Elle empêche le partage des scripts" },
+        { "id": "d", "text": "Elle supprime la nécessité de documenter les méthodes" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q37",
+      "sectionId": "bash-automatisation",
+      "text": "Qu'est-ce que Bash ?",
+      "options": [
+        { "id": "a", "text": "Un interpréteur de commandes Linux/Unix pour écrire des scripts d'automatisation" },
+        { "id": "b", "text": "Une bibliothèque Python de visualisation" },
+        { "id": "c", "text": "Un format de fichier image" },
+        { "id": "d", "text": "Une base de données relationnelle" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q38",
+      "sectionId": "bash-automatisation",
+      "text": "Quelle est la première ligne d'un script Bash (shebang) ?",
+      "options": [
+        { "id": "a", "text": "#!/bin/bash" },
+        { "id": "b", "text": "#!/usr/bin/python" },
+        { "id": "c", "text": "import bash" },
+        { "id": "d", "text": "bash --start" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q39",
+      "sectionId": "bash-automatisation",
+      "text": "Comment rendre un script Bash exécutable ?",
+      "options": [
+        { "id": "a", "text": "chmod +x script.sh" },
+        { "id": "b", "text": "git init script.sh" },
+        { "id": "c", "text": "pip install script.sh" },
+        { "id": "d", "text": "python script.sh" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q40",
+      "sectionId": "bash-automatisation",
+      "text": "Que fait set -e dans un script Bash ?",
+      "options": [
+        { "id": "a", "text": "Arrête le script en cas d'erreur" },
+        { "id": "b", "text": "Ignore toutes les erreurs" },
+        { "id": "c", "text": "Supprime le fichier script" },
+        { "id": "d", "text": "Planifie l'exécution avec cron" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q41",
+      "sectionId": "bash-automatisation",
+      "text": "Le Planificateur de tâches Windows est l'équivalent de :",
+      "options": [
+        { "id": "a", "text": "cron sur Linux" },
+        { "id": "b", "text": "Git sur GitHub" },
+        { "id": "c", "text": "Pandas en Python" },
+        { "id": "d", "text": "NumPy en Python" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q42",
+      "sectionId": "numpy-pandas",
+      "text": "NumPy est spécialisé dans :",
+      "options": [
+        { "id": "a", "text": "Les calculs numériques rapides et les tableaux multidimensionnels (ndarray)" },
+        { "id": "b", "text": "La création de sites web" },
+        { "id": "c", "text": "La gestion de versions Git" },
+        { "id": "d", "text": "L'édition de texte uniquement" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q43",
+      "sectionId": "numpy-pandas",
+      "text": "Comment importer NumPy en Python ?",
+      "options": [
+        { "id": "a", "text": "import numpy as np" },
+        { "id": "b", "text": "import pandas as np" },
+        { "id": "c", "text": "pip numpy install" },
+        { "id": "d", "text": "from git import numpy" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q44",
+      "sectionId": "numpy-pandas",
+      "text": "Pandas permet de manipuler des données sous forme de :",
+      "options": [
+        { "id": "a", "text": "DataFrames (tableaux avec colonnes nommées)" },
+        { "id": "b", "text": "Images bitmap uniquement" },
+        { "id": "c", "text": "Scripts Bash" },
+        { "id": "d", "text": "Commits Git" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q45",
+      "sectionId": "numpy-pandas",
+      "text": "Quelle commande Pandas lit un fichier CSV ?",
+      "options": [
+        { "id": "a", "text": "pd.read_csv(\"donnees.csv\")" },
+        { "id": "b", "text": "pd.write_csv(\"donnees.csv\")" },
+        { "id": "c", "text": "np.read_csv(\"donnees.csv\")" },
+        { "id": "d", "text": "git pull donnees.csv" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q46",
+      "sectionId": "numpy-pandas",
+      "text": "Pandas est idéal pour :",
+      "options": [
+        { "id": "a", "text": "Le nettoyage, la fusion et la transformation des données" },
+        { "id": "b", "text": "La compilation de code C++" },
+        { "id": "c", "text": "La gestion de dépôts Git" },
+        { "id": "d", "text": "L'exécution de scripts Bash uniquement" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q47",
+      "sectionId": "seaborn-visualisation",
+      "text": "Seaborn est basé sur quelle bibliothèque ?",
+      "options": [
+        { "id": "a", "text": "Matplotlib" },
+        { "id": "b", "text": "NumPy uniquement" },
+        { "id": "c", "text": "Git" },
+        { "id": "d", "text": "Bash" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q48",
+      "sectionId": "seaborn-visualisation",
+      "text": "Seaborn est utilisé pour :",
+      "options": [
+        { "id": "a", "text": "Créer des graphiques statistiques élégants et informatifs" },
+        { "id": "b", "text": "Gérer les versions de code" },
+        { "id": "c", "text": "Compiler des scripts Bash" },
+        { "id": "d", "text": "Stocker des données dans GenBank" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q49",
+      "sectionId": "seaborn-visualisation",
+      "text": "Quelle fonction Seaborn crée un graphique en barres ?",
+      "options": [
+        { "id": "a", "text": "sns.barplot(x=\"Nom\", y=\"Note\", data=df)" },
+        { "id": "b", "text": "pd.barplot(df)" },
+        { "id": "c", "text": "np.barplot(df)" },
+        { "id": "d", "text": "git barplot df" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q50",
+      "sectionId": "seaborn-visualisation",
+      "text": "Selon le cours, la visualisation avancée permet de :",
+      "options": [
+        { "id": "a", "text": "Interpréter les données et communiquer efficacement les résultats" },
+        { "id": "b", "text": "Supprimer les données avant analyse" },
+        { "id": "c", "text": "Empêcher toute modélisation" },
+        { "id": "d", "text": "Rendre les résultats incompréhensibles" }
       ],
       "correctOptionId": "a"
     }
