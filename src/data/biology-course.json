@@ -1,0 +1,275 @@
+{
+  "course": {
+    "id": "bio-cellules",
+    "title": "Biologie — La cellule",
+    "sections": [
+      {
+        "id": "membrane",
+        "title": "La membrane cellulaire",
+        "contentHtml": "<h3>Structure de la membrane plasmique</h3><p>La membrane est une <strong>bicouche lipidique</strong> composée de phospholipides. Chaque phospholipide possède une tête hydrophile (polaire) et deux queues hydrophobes (apolaires).</p><table><thead><tr><th>Composant</th><th>Rôle</th><th>Proportion</th></tr></thead><tbody><tr><td>Phospholipides</td><td>Structure de base</td><td>~50%</td></tr><tr><td>Protéines</td><td>Transport, récepteurs</td><td>~40%</td></tr><tr><td>Glucides</td><td>Reconnaissance cellulaire</td><td>~10%</td></tr></tbody></table><p><strong>Formule de la perméabilité :</strong> <em>P = k × A / d</em> où <em>k</em> est le coefficient de diffusion, <em>A</em> la surface et <em>d</em> l'épaisseur.</p>"
+      },
+      {
+        "id": "mitochondrie",
+        "title": "La mitochondrie",
+        "contentHtml": "<h3>La centrale énergétique de la cellule</h3><p>La mitochondrie produit l'<strong>ATP</strong> par la respiration cellulaire. Elle possède sa propre ADN (ADNmt) et une double membrane.</p><table><thead><tr><th>Étape</th><th>Lieu</th><th>Produits</th></tr></thead><tbody><tr><td>Glycolyse</td><td>Cytoplasme</td><td>2 ATP, 2 NADH</td></tr><tr><td>Cycle de Krebs</td><td>Matrice mitochondriale</td><td>2 ATP, 6 NADH, 2 FADH₂</td></tr><tr><td>Chaîne respiratoire</td><td>Membrane interne</td><td>~34 ATP</td></tr></tbody></table><p><strong>Bilan total :</strong> <em>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ~38 ATP</em></p>"
+      },
+      {
+        "id": "noyau",
+        "title": "Le noyau cellulaire",
+        "contentHtml": "<h3>Le centre de contrôle génétique</h3><p>Le noyau contient l'<strong>ADN</strong> organisé en chromosomes. Il est entouré d'une enveloppe nucléaire à double membrane percée de pores nucléaires.</p><table><thead><tr><th>Structure</th><th>Fonction</th></tr></thead><tbody><tr><td>Chromatine</td><td>ADN + histones, stockage de l'information</td></tr><tr><td>Nucléole</td><td>Synthèse des ribosomes (ARNr)</td></tr><tr><td>Pores nucléaires</td><td>Échanges entre noyau et cytoplasme</td></tr><tr><td>Enveloppe nucléaire</td><td>Protection et compartimentation</td></tr></tbody></table><p><strong>Loi de Chargaff :</strong> <em>%A = %T</em> et <em>%G = %C</em> dans l'ADN double brin.</p>"
+      },
+      {
+        "id": "photosynthese",
+        "title": "La photosynthèse",
+        "contentHtml": "<h3>Conversion de l'énergie lumineuse</h3><p>La photosynthèse se déroule dans les <strong>chloroplastes</strong>, principalement dans les thylakoïdes (phase lumineuse) et le stroma (phase sombre).</p><table><thead><tr><th>Phase</th><th>Lieu</th><th>Réactions clés</th></tr></thead><tbody><tr><td>Phase lumineuse</td><td>Thylakoïdes</td><td>Photolyse de l'eau, production ATP et NADPH</td></tr><tr><td>Phase sombre (Calvin)</td><td>Stroma</td><td>Fixation du CO₂, synthèse du glucose</td></tr></tbody></table><p><strong>Équation globale :</strong> <em>6CO₂ + 6H₂O + lumière → C₆H₁₂O₆ + 6O₂</em></p><p>Rendement : environ <em>1%</em> de l'énergie solaire est convertie en énergie chimique.</p>"
+      },
+      {
+        "id": "mitose",
+        "title": "La mitose",
+        "contentHtml": "<h3>Division cellulaire équationnelle</h3><p>La mitose permet la <strong>reproduction asexuée</strong> et la croissance. Elle produit deux cellules filles génétiquement identiques.</p><table><thead><tr><th>Phase</th><th>Événements principaux</th></tr></thead><tbody><tr><td>Prophase</td><td>Condensation des chromosomes, disparition de l'enveloppe nucléaire</td></tr><tr><td>Métaphase</td><td>Alignement des chromosomes sur la plaque équatoriale</td></tr><tr><td>Anaphase</td><td>Séparation des chromatides sœurs vers les pôles</td></tr><tr><td>Télophase</td><td>Reformation des enveloppes nucléaires, décondensation</td></tr><tr><td>Cytokinèse</td><td>Division du cytoplasme</td></tr></tbody></table><p><strong>Durée moyenne :</strong> <em>~1 à 2 heures</em> dans les cellules humaines.</p>"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "sectionId": "membrane",
+      "text": "Quelle est la fonction principale de la membrane plasmique ?",
+      "options": [
+        { "id": "a", "text": "Séparer le contenu cellulaire du milieu extérieur" },
+        { "id": "b", "text": "Produire de l'ATP" },
+        { "id": "c", "text": "Stocker l'information génétique" },
+        { "id": "d", "text": "Synthétiser les protéines ribosomales" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q02",
+      "sectionId": "membrane",
+      "text": "De quoi est principalement composée la bicouche lipidique ?",
+      "options": [
+        { "id": "a", "text": "De phospholipides" },
+        { "id": "b", "text": "De cellulose" },
+        { "id": "c", "text": "De peptides" },
+        { "id": "d", "text": "De nucléotides" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q03",
+      "sectionId": "membrane",
+      "text": "Quelle partie du phospholipide est hydrophobe ?",
+      "options": [
+        { "id": "a", "text": "Les deux queues lipidiques" },
+        { "id": "b", "text": "La tête phosphate" },
+        { "id": "c", "text": "Le groupe glucidique" },
+        { "id": "d", "text": "La chaîne protéique" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q04",
+      "sectionId": "membrane",
+      "text": "Quel rôle jouent les protéines de membrane ?",
+      "options": [
+        { "id": "a", "text": "Transport et réception de signaux" },
+        { "id": "b", "text": "Réplication de l'ADN" },
+        { "id": "c", "text": "Photosynthèse" },
+        { "id": "d", "text": "Division du noyau" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q05",
+      "sectionId": "mitochondrie",
+      "text": "Quelle molécule énergétique est produite par la mitochondrie ?",
+      "options": [
+        { "id": "a", "text": "L'ATP" },
+        { "id": "b", "text": "L'ADN" },
+        { "id": "c", "text": "Le glucose" },
+        { "id": "d", "text": "L'ARNm" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q06",
+      "sectionId": "mitochondrie",
+      "text": "Où se déroule le cycle de Krebs ?",
+      "options": [
+        { "id": "a", "text": "Dans la matrice mitochondriale" },
+        { "id": "b", "text": "Dans le cytoplasme" },
+        { "id": "c", "text": "Dans le noyau" },
+        { "id": "d", "text": "Dans le réticulum endoplasmique" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q07",
+      "sectionId": "mitochondrie",
+      "text": "Combien d'ATP environ produit la respiration cellulaire complète ?",
+      "options": [
+        { "id": "a", "text": "Environ 38 ATP" },
+        { "id": "b", "text": "2 ATP" },
+        { "id": "c", "text": "100 ATP" },
+        { "id": "d", "text": "Aucun ATP" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q08",
+      "sectionId": "mitochondrie",
+      "text": "Quelle est la particularité génétique de la mitochondrie ?",
+      "options": [
+        { "id": "a", "text": "Elle possède son propre ADN (ADNmt)" },
+        { "id": "b", "text": "Elle n'a aucun acide nucléique" },
+        { "id": "c", "text": "Elle contient uniquement de l'ARNr" },
+        { "id": "d", "text": "Son ADN est identique à celui du noyau" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q09",
+      "sectionId": "noyau",
+      "text": "Quelle molécule est stockée dans le noyau ?",
+      "options": [
+        { "id": "a", "text": "L'ADN" },
+        { "id": "b", "text": "L'ATP uniquement" },
+        { "id": "c", "text": "Le glucose" },
+        { "id": "d", "text": "Les lipides de membrane" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q10",
+      "sectionId": "noyau",
+      "text": "Quel est le rôle du nucléole ?",
+      "options": [
+        { "id": "a", "text": "Synthèse des ribosomes" },
+        { "id": "b", "text": "Production d'ATP" },
+        { "id": "c", "text": "Division cellulaire" },
+        { "id": "d", "text": "Photosynthèse" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q11",
+      "sectionId": "noyau",
+      "text": "Que permettent les pores nucléaires ?",
+      "options": [
+        { "id": "a", "text": "Les échanges entre noyau et cytoplasme" },
+        { "id": "b", "text": "La synthèse de l'ATP" },
+        { "id": "c", "text": "La division du cytoplasme" },
+        { "id": "d", "text": "La fixation du CO₂" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q12",
+      "sectionId": "noyau",
+      "text": "Selon la loi de Chargaff, dans l'ADN double brin :",
+      "options": [
+        { "id": "a", "text": "%A = %T et %G = %C" },
+        { "id": "b", "text": "%A = %G" },
+        { "id": "c", "text": "%T = %C" },
+        { "id": "d", "text": "Toutes les bases sont égales" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q13",
+      "sectionId": "photosynthese",
+      "text": "Dans quel organite se déroule la photosynthèse ?",
+      "options": [
+        { "id": "a", "text": "Le chloroplaste" },
+        { "id": "b", "text": "La mitochondrie" },
+        { "id": "c", "text": "Le noyau" },
+        { "id": "d", "text": "Le lysosome" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q14",
+      "sectionId": "photosynthese",
+      "text": "Où se déroule la phase lumineuse ?",
+      "options": [
+        { "id": "a", "text": "Dans les thylakoïdes" },
+        { "id": "b", "text": "Dans le stroma" },
+        { "id": "c", "text": "Dans le cytoplasme" },
+        { "id": "d", "text": "Dans le nucléole" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q15",
+      "sectionId": "photosynthese",
+      "text": "Quel est le produit principal de la photosynthèse ?",
+      "options": [
+        { "id": "a", "text": "Le glucose (C₆H₁₂O₆)" },
+        { "id": "b", "text": "L'ATP uniquement" },
+        { "id": "c", "text": "Le CO₂" },
+        { "id": "d", "text": "L'urée" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q16",
+      "sectionId": "photosynthese",
+      "text": "Quel gaz est libéré lors de la photosynthèse ?",
+      "options": [
+        { "id": "a", "text": "L'oxygène (O₂)" },
+        { "id": "b", "text": "Le CO₂" },
+        { "id": "c", "text": "L'azote (N₂)" },
+        { "id": "d", "text": "Le méthane (CH₄)" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q17",
+      "sectionId": "mitose",
+      "text": "Combien de cellules filles produit la mitose ?",
+      "options": [
+        { "id": "a", "text": "2 cellules identiques" },
+        { "id": "b", "text": "4 cellules différentes" },
+        { "id": "c", "text": "1 seule cellule" },
+        { "id": "d", "text": "8 cellules" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q18",
+      "sectionId": "mitose",
+      "text": "À quelle phase les chromosomes s'alignent sur la plaque équatoriale ?",
+      "options": [
+        { "id": "a", "text": "La métaphase" },
+        { "id": "b", "text": "La prophase" },
+        { "id": "c", "text": "La télophase" },
+        { "id": "d", "text": "La cytokinèse" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q19",
+      "sectionId": "mitose",
+      "text": "Que se passe-t-il pendant l'anaphase ?",
+      "options": [
+        { "id": "a", "text": "Séparation des chromatides sœurs vers les pôles" },
+        { "id": "b", "text": "Condensation des chromosomes" },
+        { "id": "c", "text": "Reformation de l'enveloppe nucléaire" },
+        { "id": "d", "text": "Réplication de l'ADN" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q20",
+      "sectionId": "mitose",
+      "text": "Quel est le rôle principal de la mitose ?",
+      "options": [
+        { "id": "a", "text": "Croissance et renouvellement des tissus" },
+        { "id": "b", "text": "Production de gamètes" },
+        { "id": "c", "text": "Photosynthèse" },
+        { "id": "d", "text": "Respiration cellulaire" }
+      ],
+      "correctOptionId": "a"
+    }
+  ]
+}

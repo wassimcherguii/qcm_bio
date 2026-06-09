@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #ffd6e8;
+  --color-mint: #c8f7dc;
+  --color-lavender: #e8d9ff;
+  --color-cream: #fff9fc;
+  --color-coral: #ff8fab;
+  --color-deep-pink: #e85d9a;
+  --font-display: "Comfortaa", sans-serif;
+  --font-body: "Nunito", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: #4a3f55;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.course-content h3 {
+  font-family: var(--font-display);
+  color: var(--color-deep-pink);
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.course-content p {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.course-content table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 8px rgba(255, 143, 171, 0.15);
+}
+
+.course-content thead tr {
+  background: linear-gradient(135deg, var(--color-blush), var(--color-lavender));
+}
+
+.course-content th {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  font-weight: 700;
+  color: #6b4c6e;
+}
+
+.course-content td {
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid #fce4ef;
+  background: white;
+}
+
+.course-content tbody tr:nth-child(even) td {
+  background: #fff5f9;
+}
+
+.course-content em {
+  font-style: italic;
+  color: var(--color-deep-pink);
+  font-weight: 600;
+}
+
+.course-content strong {
+  color: #6b4c6e;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes bounce-correct {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.animate-bounce-correct {
+  animation: bounce-correct 0.4s ease;
+}
